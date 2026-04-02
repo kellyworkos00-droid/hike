@@ -1,0 +1,14 @@
+- [x] Verify that the copilot-instructions.md file in the .github directory is created.
+- [x] Clarify Project Requirements.
+- [x] Scaffold the Project.
+- [x] Customize the Project.
+- [x] Install Required Extensions (none required).
+- [x] Compile the Project.
+- [x] Create and Run Task (skipped; npm scripts are sufficient).
+- [ ] Launch the Project (pending user confirmation for debug mode).
+- [x] Ensure Documentation is Complete.
+
+- Use '.' as the working directory unless user specifies otherwise.
+- Do not create a new folder unless the user explicitly requests it.
+- Keep communication concise and focused.
+- Follow development best practices.
